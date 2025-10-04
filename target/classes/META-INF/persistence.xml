@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.1"
+    xmlns="https://jakarta.ee/xml/ns/persistence"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+    https://jakarta.ee/xml/ns/persistence/persistence_3_1.xsd">
+
+    <persistence-unit name="empresa-pu" transaction-type="RESOURCE_LOCAL">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+        
+        <!-- Listado explícito de todas las entidades -->
+        <class>com.frc.isi.empresa.entities.Departamento</class>
+        <class>com.frc.isi.empresa.entities.Puesto</class>
+        <class>com.frc.isi.empresa.entities.Empleado</class>
+
+        <properties>
+            <!-- Propiedades de conexión a H2 en memoria -->
+            <property name="jakarta.persistence.jdbc.driver" value="org.h2.Driver" />
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:h2:mem:employeedb;DB_CLOSE_DELAY=-1" />
+            <property name="jakarta.persistence.jdbc.user" value="sa" />
+            <property name="jakarta.persistence.jdbc.password" value="" />
+
+            <!-- Propiedades de Hibernate -->
+            <property name="hibernate.show_sql" value="true" />
+            <property name="hibernate.format_sql" value="true" />
+            
+            <!-- 
+            IMPORTANTE: Configuración para que JPA/Hibernate ejecute el script DDL.
+            Aseguramos la acción de creación del esquema usando el script DDL.
+            -->
+            <property name="jakarta.persistence.schema-generation.database.action" value="create" />
+            <property name="jakarta.persistence.schema-generation.create-source" value="script" />
+            <property name="jakarta.persistence.schema-generation.create-script-source" value="META-INF/db-schema.sql" />
+            
+            <!-- 
+            Desactivamos hbm2ddl.auto explícitamente para evitar conflictos
+            con las propiedades de jakarta.persistence.schema-generation
+            -->
+            <property name="hibernate.hbm2ddl.auto" value="none" />
+        </properties>
+
+    </persistence-unit>
+</persistence>

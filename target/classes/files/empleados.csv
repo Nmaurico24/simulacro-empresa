@@ -1,0 +1,21 @@
+nombre,edad,fecha_ingreso,salario,empleado_fijo,departamento,puesto
+Juan Pérez,32,2018-05-12,45000.00,true,Recursos Humanos,Analista
+Ana López,27,2020-03-15,38000.00,false,IT,Desarrollador
+Carlos Gómez,45,2010-11-01,60000.00,true,Marketing,Gerente
+María Sánchez,30,2019-07-25,42000.00,true,Recursos Humanos,Analista
+Pedro Ruiz,38,2015-02-10,55000.00,true,IT,Soporte
+Lucía Fernández,24,2021-08-03,32000.00,false,Marketing,Desarrollador
+Ramiro Díaz,41,2012-12-19,58000.00,true,Recursos Humanos,Gerente
+Laura Torres,29,2020-09-09,39000.00,false,IT,Analista
+Esteban Morales,34,2017-06-11,47000.00,true,Marketing,Desarrollador
+Sofía Herrera,26,2021-04-22,34000.00,false,Recursos Humanos,Soporte
+Andrés Castro,39,2014-10-05,52000.00,true,IT,Gerente
+Valeria Vega,31,2018-01-16,44000.00,true,Marketing,Analista
+Martín Bustos,28,2019-08-30,36000.00,false,Recursos Humanos,Desarrollador
+Paula Iglesias,35,2016-03-21,50000.00,true,IT,Soporte
+Diego Navarro,42,2011-07-17,61000.00,true,Marketing,Gerente
+Carolina Ríos,25,2022-02-14,31000.00,false,Recursos Humanos,Analista
+Javier Suárez,33,2018-11-29,46000.00,true,IT,Desarrollador
+Florencia Molina,29,2020-06-18,38000.00,false,Marketing,Soporte
+Hernán López,37,2015-09-24,54000.00,true,Recursos Humanos,Gerente
+Natalia Ortiz,28,2019-12-07,37000.00,false,IT,Analista
