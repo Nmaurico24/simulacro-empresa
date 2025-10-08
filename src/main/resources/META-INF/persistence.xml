@@ -23,19 +23,14 @@
             <!-- Propiedades de Hibernate -->
             <property name="hibernate.show_sql" value="true" />
             <property name="hibernate.format_sql" value="true" />
+            <property name="hibernate.hbm2ddl.import_script_sql_extractor" 
+          value="org.hibernate.tool.schema.internal.script.SimpleSqlScriptExtractor" />
             
-            <!-- 
-            IMPORTANTE: Configuración para que JPA/Hibernate ejecute el script DDL.
-            Aseguramos la acción de creación del esquema usando el script DDL.
-            -->
+
             <property name="jakarta.persistence.schema-generation.database.action" value="create" />
             <property name="jakarta.persistence.schema-generation.create-source" value="script" />
             <property name="jakarta.persistence.schema-generation.create-script-source" value="META-INF/db-schema.sql" />
-            
-            <!-- 
-            Desactivamos hbm2ddl.auto explícitamente para evitar conflictos
-            con las propiedades de jakarta.persistence.schema-generation
-            -->
+
             <property name="hibernate.hbm2ddl.auto" value="none" />
         </properties>
 
